@@ -556,3 +556,7 @@
 ||cladri.shop^
 ||alverique.shop^
 ||googleinput.com^
+||hotjar.pro^
+||rum-metrics.net^
+||rum-metrics.com^
+||ashenshadowfort.top^
