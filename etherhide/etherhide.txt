@@ -426,3 +426,8 @@
 ||ni9.bid^
 ||tokenswar.com^
 ||www.etherwaifus.co^
+||api.artblocks.io^
+||p5js.org^
+||aframe.io^
+||www.babylonjs.com^
+||threejs.org^
