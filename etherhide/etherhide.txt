@@ -437,3 +437,5 @@
 ||lol.com^
 ||www.blackmeuppodcast.com^
 ||ipfs.foundation.app^
+||duskreaverhold.top^
+||ashenfrontier.com^
