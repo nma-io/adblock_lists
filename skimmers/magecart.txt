@@ -586,3 +586,6 @@
 ||premiosonline.click^
 ||ceruos.click^
 ||mipuntodecanje.click^
+||aspserv.top^
+||ssiserv.top^
+||static-libires.top^
