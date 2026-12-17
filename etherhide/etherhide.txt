@@ -446,3 +446,5 @@
 ||kernels.julian-h.de^
 ||ipfs.fleek.co^
 ||www.jeffgdavis.com^
+||api.singidea.com^
+||wildreceipt.com^
