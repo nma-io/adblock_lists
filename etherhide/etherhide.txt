@@ -440,3 +440,9 @@
 ||duskreaverhold.top^
 ||ashenfrontier.com^
 ||www.glitchmarfa.com^
+||0p.infura-ipfs.io^
+||vottakvotnenado.org^
+||sabos.cc^
+||kernels.julian-h.de^
+||ipfs.fleek.co^
+||www.jeffgdavis.com^
