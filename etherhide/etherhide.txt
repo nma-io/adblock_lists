@@ -448,3 +448,4 @@
 ||www.jeffgdavis.com^
 ||api.singidea.com^
 ||wildreceipt.com^
+||chibifighters.com^
