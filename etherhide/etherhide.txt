@@ -449,3 +449,4 @@
 ||api.singidea.com^
 ||wildreceipt.com^
 ||chibifighters.com^
+||www.bitguild.com^
