@@ -454,3 +454,4 @@
 ||sslrdszcp02.cc^
 ||ddnchecf33.cc^
 ||ddnchecf36.cc^
+||scomper.store^
