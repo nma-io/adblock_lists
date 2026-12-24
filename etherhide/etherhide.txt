@@ -456,3 +456,4 @@
 ||ddnchecf36.cc^
 ||scomper.store^
 ||www.aethia.co^
+||cryptokiddytoys.store^
