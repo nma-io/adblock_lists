@@ -457,3 +457,6 @@
 ||scomper.store^
 ||www.aethia.co^
 ||cryptokiddytoys.store^
+||cryptot.co^
+||hype3.bid^
+||ethercraft.io^
