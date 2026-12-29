@@ -460,3 +460,5 @@
 ||cryptot.co^
 ||hype3.bid^
 ||ethercraft.io^
+||metametricsdata.com^
+||keepcss-custom.com^
