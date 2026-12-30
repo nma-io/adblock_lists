@@ -462,3 +462,4 @@
 ||ethercraft.io^
 ||metametricsdata.com^
 ||keepcss-custom.com^
+||lonochat.com^
